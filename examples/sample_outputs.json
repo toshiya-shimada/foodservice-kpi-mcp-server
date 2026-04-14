@@ -1,0 +1,10 @@
+{
+  "calculate_fl_ratio": {
+    "fl_ratio": 0.57,
+    "food_cost_ratio": 0.32,
+    "labor_cost_ratio": 0.25,
+    "total_fl_cost": 570000,
+    "summary": "FL ratio is 57.00% with food cost 32.00% and labor cost 25.00%.",
+    "warnings": []
+  }
+}

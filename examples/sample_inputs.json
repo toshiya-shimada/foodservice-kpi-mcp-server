@@ -1,0 +1,16 @@
+{
+  "calculate_fl_ratio": {
+    "sales": 1000000,
+    "food_cost": 320000,
+    "labor_cost": 250000
+  },
+  "calculate_break_even_sales": {
+    "fixed_costs": 450000,
+    "variable_cost_ratio": 0.58
+  },
+  "simulate_sales_from_basic_assumptions": {
+    "customer_count": 45,
+    "average_spend_per_customer": 1300,
+    "operating_days": 26
+  }
+}
